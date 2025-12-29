@@ -1,0 +1,176 @@
+{
+  "typography": {
+    "font_family": {
+      "headings": "Manrope, sans-serif",
+      "body": "Inter, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "weights": {
+      "light": 300,
+      "regular": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700,
+      "black": 900
+    },
+    "sizes": {
+      "h1": "text-4xl md:text-5xl lg:text-6xl tracking-tight font-bold",
+      "h2": "text-3xl md:text-4xl tracking-tight font-semibold",
+      "h3": "text-2xl md:text-3xl font-semibold",
+      "body_lg": "text-lg leading-relaxed",
+      "body_base": "text-base leading-relaxed",
+      "caption": "text-sm text-muted-foreground uppercase tracking-wider"
+    }
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "DEFAULT": "#002F34",
+        "foreground": "#FFFFFF",
+        "hover": "#00454A"
+      },
+      "secondary": {
+        "DEFAULT": "#F2F4F5",
+        "foreground": "#002F34",
+        "hover": "#E0E2E3"
+      },
+      "accent": {
+        "DEFAULT": "#FF5A5F",
+        "foreground": "#FFFFFF",
+        "hover": "#E0484D"
+      },
+      "background": {
+        "DEFAULT": "#F2F4F5",
+        "paper": "#FFFFFF"
+      },
+      "text": {
+        "primary": "#002F34",
+        "secondary": "#4A5568",
+        "muted": "#A0AEC0"
+      },
+      "border": {
+        "DEFAULT": "#E2E8F0",
+        "focus": "#002F34"
+      }
+    },
+    "usage": {
+      "primary_action": "bg-accent text-white hover:bg-accent/90",
+      "secondary_action": "bg-white border border-primary text-primary hover:bg-gray-50",
+      "surface": "bg-white shadow-sm border border-gray-100",
+      "dashboard_bg": "bg-[#F2F4F5]"
+    }
+  },
+  "visual_enhancers": {
+    "shadows": {
+      "card": "shadow-[0_2px_8px_rgba(0,0,0,0.08)] hover:shadow-[0_8px_24px_rgba(0,0,0,0.12)] transition-shadow duration-300",
+      "dropdown": "shadow-xl border border-gray-100",
+      "button": "shadow-sm hover:shadow-md"
+    },
+    "borders": {
+      "card": "border border-gray-200 rounded-lg",
+      "input": "border-gray-300 focus:border-primary focus:ring-1 focus:ring-primary rounded-md"
+    },
+    "radius": {
+      "default": "rounded-lg",
+      "button": "rounded-md",
+      "card": "rounded-xl"
+    }
+  },
+  "grids": {
+    "listing_feed": "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6",
+    "dashboard": "grid grid-cols-1 md:grid-cols-12 gap-6",
+    "detail_page": "grid grid-cols-1 lg:grid-cols-12 gap-8"
+  },
+  "components": {
+    "ListingCard": {
+      "structure": "Vertical stack: Image (aspect-video) -> Content Padding (p-4) -> Title -> Price -> Meta Row -> Location/Date",
+      "style": "bg-white rounded-xl overflow-hidden border border-gray-200 hover:border-primary/30 transition-all duration-300 group cursor-pointer"
+    },
+    "SearchBar": {
+      "structure": "Input group with icon left, clear button right, search button attached",
+      "style": "h-12 or h-14, bg-white shadow-md rounded-lg border-0 ring-1 ring-gray-200 focus-within:ring-2 focus-within:ring-primary"
+    },
+    "Button": {
+      "primary": "bg-primary text-white hover:bg-primary/90 h-10 px-6 font-medium rounded-md transition-colors",
+      "accent": "bg-accent text-white hover:bg-accent/90 h-10 px-6 font-bold rounded-md shadow-sm hover:shadow-md transition-all"
+    }
+  },
+  "motion": {
+    "hover": "transition-all duration-200 ease-out",
+    "page_transition": "animate-in fade-in slide-in-from-bottom-4 duration-500",
+    "card_hover": "group-hover:-translate-y-1 duration-300 ease-out"
+  },
+  "image_urls": {
+    "cars": [
+      {
+        "url": "https://images.unsplash.com/photo-1613565681173-f3dd7517c53b",
+        "alt": "White Mercedes C Class Side View",
+        "category": "sedan"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1552650599-89e0f92c6dcf",
+        "alt": "White Mercedes Front View",
+        "category": "sedan"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1758411898215-fd378b500042",
+        "alt": "White Infiniti SUV",
+        "category": "suv"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1762130099265-10151a33f1e4",
+        "alt": "White SUV on Road",
+        "category": "suv"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1760818683399-975a963a7810",
+        "alt": "Yellow Jeep Wrangler",
+        "category": "suv_accent"
+      }
+    ],
+    "users": [
+      {
+        "url": "https://images.unsplash.com/photo-1764084051438-369ad6a09334",
+        "alt": "Smiling Man Portrait",
+        "category": "seller"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1758518729459-235dcaadc611",
+        "alt": "Professional Woman Portrait",
+        "category": "seller"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1752952952773-80378cefc23d",
+        "alt": "Casual Man Office",
+        "category": "user"
+      }
+    ]
+  },
+  "instructions_to_main_agent": {
+    "general": "Build a clean, trustworthy Romanian car marketplace. Use the 'Manrope' font for headings to give it a modern but friendly feel. The primary color is a deep teal (#002F34) for trust, with a vibrant coral (#FF5A5F) for conversion actions (Contact, Buy).",
+    "layout_rules": [
+      "Use generous padding (p-6, p-8) inside cards to prevent text crowding.",
+      "Ensure the 'Contact Unlock' flow is prominent on the listing detail page.",
+      "The Dashboard should feel like a 'Control Room' - dense but organized data.",
+      "Use 'lucide-react' for all icons."
+    ],
+    "language": "All text MUST be in Romanian. Use terms like 'Vinde', 'Cumpără', 'Contactează', 'Preț', 'Anul', 'Kilometraj'.",
+    "components": "Use Shadcn UI for complex interactions (Dialogs, Dropdowns, Forms). Customize them to match the rounded-lg and border styles defined above."
+  },
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy",
+    "Use glass-morphism effects with backdrop filters (12-24px blur) sparingly, mostly for sticky headers.",
+    "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms.",
+    "You MUST NOT center align the app container.",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations.",
+    "NEVER: use AI assistant Emoji characters like 🤖🧠 etc for icons.",
+    "Every interaction needs micro-animations - hover states, transitions.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "Prioritize using pre-existing components from src/components/ui when applicable.",
+    "Components MUST use named exports.",
+    "Pages MUST use default exports.",
+    "Use 'sonner' for toasts."
+  ]
+}

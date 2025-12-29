@@ -1,0 +1,88 @@
+{
+  "summary": {
+    "total_tests": 13,
+    "passed_tests": 13,
+    "success_rate": 100.0,
+    "timestamp": "2025-12-29T20:41:13.749733"
+  },
+  "test_results": [
+    {
+      "test": "API Root",
+      "success": true,
+      "details": "Message: RablaAuto.ro API",
+      "timestamp": "2025-12-29T20:41:10.918758"
+    },
+    {
+      "test": "Get Brands",
+      "success": true,
+      "details": "Found 20 brands",
+      "timestamp": "2025-12-29T20:41:10.984221"
+    },
+    {
+      "test": "User Registration",
+      "success": true,
+      "details": "User ID: user_4c4946c8ebe6",
+      "timestamp": "2025-12-29T20:41:11.423581"
+    },
+    {
+      "test": "User Login",
+      "success": true,
+      "details": "Token received",
+      "timestamp": "2025-12-29T20:41:11.824184"
+    },
+    {
+      "test": "Get Current User",
+      "success": true,
+      "details": "User: Test User",
+      "timestamp": "2025-12-29T20:41:11.888255"
+    },
+    {
+      "test": "Create Listing",
+      "success": true,
+      "details": "Listing ID: listing_41dc2e3ef7aa",
+      "timestamp": "2025-12-29T20:41:12.009876"
+    },
+    {
+      "test": "Get Listings",
+      "success": true,
+      "details": "Found 1 listings",
+      "timestamp": "2025-12-29T20:41:12.079880"
+    },
+    {
+      "test": "Get Single Listing",
+      "success": true,
+      "details": "Contact hidden: True",
+      "timestamp": "2025-12-29T20:41:12.170896"
+    },
+    {
+      "test": "Get My Listings",
+      "success": true,
+      "details": "Found 1 listings, includes test: True",
+      "timestamp": "2025-12-29T20:41:12.236684"
+    },
+    {
+      "test": "Update Listing",
+      "success": true,
+      "details": "Price updated to 42000.0",
+      "timestamp": "2025-12-29T20:41:12.340001"
+    },
+    {
+      "test": "Payment Checkout",
+      "success": true,
+      "details": "Session ID: cs_test_a1uwBNgusvA2vdZSHTR7AuKhcaRArLqjR2o2zlSSqWbps3LhvnogK2BODL",
+      "timestamp": "2025-12-29T20:41:13.590208"
+    },
+    {
+      "test": "Unauthorized Access",
+      "success": true,
+      "details": "Correctly rejected unauthorized request",
+      "timestamp": "2025-12-29T20:41:13.676019"
+    },
+    {
+      "test": "Invalid Login",
+      "success": true,
+      "details": "Correctly rejected invalid credentials",
+      "timestamp": "2025-12-29T20:41:13.749172"
+    }
+  ]
+}
